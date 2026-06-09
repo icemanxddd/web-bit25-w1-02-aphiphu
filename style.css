@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.sigma {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    flex-direction: column;
+}
+
+.center {
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.5em;
+}
+
+.card {
+    display: flex;
+    width: 70%;
+    height: 70%;
+    padding: 10px;
+    gap: 5px;
+    flex-direction: column;
+    background-color: antiquewhite;
+    text-align: center;
+    margin-top: 30%;
+    border-radius: 15px;
+}
+
+.card-header {
+    text-align: center;
+    padding: 10px;
+}
+
+.inside {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+}
+
